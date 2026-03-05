@@ -1,4 +1,4 @@
-# Uninformed Search Strategies — Terminal Implementation v2
+# Uninformed Search Strategies — Terminal Implementation
 
 Artificial Intelligence course demonstration. - Individual Assignment
 BFS, DFS, and their variants applied to five classical AI search problems.
@@ -222,18 +222,6 @@ The 8-Puzzle dramatically illustrates the DFS problem — it gets lost in a very
 | DFS | ✔ | 552 | 553 |
 | IDDFS | ✔ | 2 | 4 |
 | **BDS** | **✔** | **2** | **2** |
-
----
-
-## New in v2
-
-- **8-Puzzle problem** — 3 presets (easy/medium/hard) + random generation
-- **Node limit safety cap** — all strategies stop gracefully instead of hanging
-- **Live progress callback** — spinner + live expansion counter during search
-- **Interactive step viewer** — navigate solution paths with N/P/Q/F/L keys
-- **ASCII bar chart** — visual comparison of node expansions across strategies
-- **Session history** — tracks every problem run this session (menu option 8)
-- **Strategy reference guide** — full theory, complexity, and best-use case in-terminal
 
 ---
 
